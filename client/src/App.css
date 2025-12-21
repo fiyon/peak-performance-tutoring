@@ -1,0 +1,19 @@
+/* GLOBAL DARK + TEAL DASHBOARD SCROLLBAR */
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #0b1220; /* darker dashboard surface */
+}
+
+*::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #115e59, #14b8a6); /* teal blend */
+  border-radius: 8px;
+  border: 2px solid #0b1220; /* subtle inset look */
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #14b8a6, #2dd4bf); /* brighter hover */
+}
